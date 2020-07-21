@@ -37,11 +37,11 @@ Podemos ver la explicación de todas las funcionalidades de la librería a trav�
 
 * bodystyle
   * dist
-    *css
-* * * *    - bodystyle.css
-* * * *    - bodustyle.map
-* * * *    - bodystyle.min.css
-* * * *    - grillaSolo.css
+    * css
+     * bodystyle.css
+     * bodustyle.map
+     * bodystyle.min.css
+     * grillaSolo.css
 * * * *    - grillaSolo.map 
 * * * *    - tema-claro.css 
 * * * *    - tema-claro.map 
