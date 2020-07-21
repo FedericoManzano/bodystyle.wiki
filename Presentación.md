@@ -42,11 +42,11 @@ Podemos ver la explicación de todas las funcionalidades de la librería a trav�
      * bodustyle.map
      * bodystyle.min.css
      * grillaSolo.css
-* * * *    - grillaSolo.map 
-* * * *    - tema-claro.css 
-* * * *    - tema-claro.map 
-* * * *    - tema-oscuro.css `Proviende de` [show-sintax]() 
-* * * *    - tema-oscuro.map
+     * grillaSolo.map 
+     * tema-claro.css 
+     * tema-claro.map 
+     * tema-oscuro.css `Proviende de` [show-sintax]() 
+     * tema-oscuro.map
 
 
 - 
