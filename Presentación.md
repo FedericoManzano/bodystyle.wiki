@@ -1,4 +1,7 @@
 # Bodystyle
+
+[![Github All Releases](https://img.shields.io/github/downloads/atom/atom/total.svg?style=flat)]()  
+
 Es una librería para la rápida creación de la interfaz de usuario en los sitios y aplicaciones web. 
 A través de tecnologías como **Webpack**, **Babel** y **Sass** se crearon un conjunto de funcionalidades típicas en el desarrollo de frontend de páginas web.
 En este documento se detallan las funcionalidades, la estructura y la/s dependencias utilizadas.
