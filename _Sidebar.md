@@ -1,0 +1,6 @@
+- [Estructura](https://github.com/FedericoManzano/bodystyle/wiki/Presentaci%C3%B3n#Estructura)
+- [Get Started]()
+- [Descarga]()
+- [Instalación]()
+- [SPA]()
+- [Licencia]()
