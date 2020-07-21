@@ -1,6 +1,7 @@
 # Bodystyle
 
-[![Generic badge](https://img.shields.io/badge/Bodystyel-v3.5.0-<COLOR>.svg)](https://shields.io/)
+[![Generic badge](https://img.shields.io/badge/bodystyle-v3.5.0-<COLOR>.svg)](https://bodystyle.000webhostapp.com)
+[! [ Licencia de GitHub ] (https://img.shields.io/github/license/Naereen/StrapDown.js.svg)] (https://github.com/FedericoManzano/bodystyle/blob/master/LICENCE)
 
 Es una librería para la rápida creación de la interfaz de usuario en los sitios y aplicaciones web. 
 A través de tecnologías como **Webpack**, **Babel** y **Sass** se crearon un conjunto de funcionalidades típicas en el desarrollo de frontend de páginas web.
