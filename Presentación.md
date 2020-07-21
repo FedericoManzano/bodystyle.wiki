@@ -35,21 +35,21 @@ Podemos ver la explicación de todas las funcionalidades de la librería a trav�
 
 ## Estructura
 
-- bodystyle
- - dist
-  - css
-   - bodystyle.css
-   - bodustyle.map
-   - bodystyle.min.css
-   - grillaSolo.css
-   - grillaSolo.map 
-   - tema-claro.css 
-   - tema-claro.map 
-   - tema-oscuro.css `Proviende de` [show-sintax]() 
-   - tema-oscuro.map
+* - bodystyle
+*  - dist
+*   - css
+*    - bodystyle.css
+*    - bodustyle.map
+*    - bodystyle.min.css
+*    - grillaSolo.css
+*    - grillaSolo.map 
+*    - tema-claro.css 
+*    - tema-claro.map 
+*    - tema-oscuro.css `Proviende de` [show-sintax]() 
+*    - tema-oscuro.map
 
 
-
+- 
 
 
 
