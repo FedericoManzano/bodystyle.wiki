@@ -26,6 +26,8 @@ Podemos ver la explicación de todas las funcionalidades de la librería a trav�
 
 ## Contenido
 
+- Estructura
+
 
 
 
