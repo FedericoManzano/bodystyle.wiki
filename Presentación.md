@@ -1,6 +1,6 @@
 # Bodystyle
 
-[![Generic badge](https://img.shields.io/badge/<bodystyle>-<v3.5.0>-<COLOR>.svg)](https://shields.io/)
+[![Generic badge](https://img.shields.io/badge/bodystyle-v3.5.0.svg)](https://shields.io/)
 
 Es una librería para la rápida creación de la interfaz de usuario en los sitios y aplicaciones web. 
 A través de tecnologías como **Webpack**, **Babel** y **Sass** se crearon un conjunto de funcionalidades típicas en el desarrollo de frontend de páginas web.
