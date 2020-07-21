@@ -26,7 +26,7 @@ Podemos ver la explicación de todas las funcionalidades de la librería a trav�
 
 ## Contenido
 
-- Estructura
+- [Estructura](https://github.com/FedericoManzano/bodystyle/wiki/Presentaci%C3%B3n#dependencias)
 
 
 
