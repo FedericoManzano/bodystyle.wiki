@@ -4,7 +4,8 @@
 [![Licencia](https://img.shields.io/badge/MIT-3.5.0-blue.svg)](https://github.com/FedericoManzano/bodystyle/blob/master/LICENCE)
 [![Npm](https://img.shields.io/badge/NPM-6.14.5-blue.svg)](https://www.npmjs.com/package/body-ui)
 [![webpack](https://img.shields.io/badge/webpack-4.43.0-blue.svg)](https://github.com/FedericoManzano/bodystyle/blob/master/webpack.config.js)
-[![babel](https://img.shields.io/badge/cssloader-3.6.0-blue.svg)](https://github.com/webpack-contrib/css-loader)
+[![css-loader](https://img.shields.io/badge/cssloader-3.6.0-blue.svg)](https://github.com/webpack-contrib/css-loader)
+[![style-loader](https://img.shields.io/badge/cssloader-1.2.1-blue.svg)](https://github.com/webpack-contrib/style-loader)
 [![package](https://img.shields.io/badge/size-3.98MB-purple.svg)](https://www.npmjs.com/package/body-ui)
 
 
