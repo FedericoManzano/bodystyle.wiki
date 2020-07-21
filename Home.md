@@ -1,0 +1,10 @@
+# Bodystyle
+Es una librería para la rápida creación de la interfaz de usuario en los sitios y aplicaciones web. 
+A través de tecnologías como **Webpack**, **Babel** y **Sass** se crearon un conjunto de funcionalidades típicas en el desarrollo de frontend de páginas web.
+En este documento se detallan las funcionalidades, la estructura y la/s dependencias utilizadas.
+
+## Documentación
+
+Podemos ver la explicación de todas las funcionalidades de la librería a través del siguiente enlace que se lleva a la documentación.
+
+[Documentación](https://bodystyle.000webhostapp.com/)
