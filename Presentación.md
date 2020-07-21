@@ -74,5 +74,24 @@ Para añadir la librería de forma rápida en un documento `html` para realizar 
 <script src="https://ghcdn.rawgit.org/FedericoManzano/bodystyle/master/dist/js/bodystyle.min.js"></script>
 ``` 
 
+### Plantilla de ejemplo 
+
+```html
+<!DOCTYPE html>
+<html>
+    <head>
+        <!-- META obligatorio para poder utilizar la libreria -->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- Link con el CDN de los estilos css  -->
+        <link rel="stylesheet" href="https://ghcdn.rawgit.org/FedericoManzano/bodystyle/master/dist/css/bodystyle.min.css">
+    </head>
+    <body>
+        <h1>Hola Mundo !!! <span class="badge badge-rojo">New</h1>
+        <script src="https://ghcdn.rawgit.org/FedericoManzano/bodystyle/master/dist/js/bodystyle.min.js"></script>
+    </body>
+</html> 
+```
+
 
 
