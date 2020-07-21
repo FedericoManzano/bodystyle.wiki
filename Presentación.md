@@ -61,7 +61,18 @@ Podemos ver la explicación de todas las funcionalidades de la librería a trav�
   * [README.md]() 
   * [package.json]() 
   * [LICENCE]() 
-  * [webpack.congig.js]()   
+  * [webpack.congig.js]()  
+
+## Get Started 
+
+Para añadir la librería de forma rápida en un documento `html` para realizar pruebas simplemente añadimos los enlaces que contienen el código de los archivos del repositorio de bodystyle.
+
+### Archivos 
+
+```html
+<link rel="stylesheet" href="https://ghcdn.rawgit.org/FedericoManzano/bodystyle/master/dist/css/bodystyle.min.css"/>
+<script src="https://ghcdn.rawgit.org/FedericoManzano/bodystyle/master/dist/js/bodystyle.min.js"></script>
+``` 
 
 
 
