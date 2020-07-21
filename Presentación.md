@@ -47,9 +47,11 @@ Podemos ver la explicación de todas las funcionalidades de la librería a trav�
      * tema-claro.map 
      * tema-oscuro.css `Proviende de` [show-sintax]() 
      * tema-oscuro.map
-
-
-- 
+  * js
+    * bodystyle.js
+    * bodystyle.min.js 
+    * bodystyle.bundle.js 
+    * bodystyle.bundle.min.js
 
 
 
