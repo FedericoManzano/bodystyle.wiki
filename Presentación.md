@@ -26,7 +26,29 @@ Podemos ver la explicación de todas las funcionalidades de la librería a trav�
 
 ## Contenido
 
-- [Estructura](https://github.com/FedericoManzano/bodystyle/wiki/Presentaci%C3%B3n#dependencias)
+- [Estructura](https://github.com/FedericoManzano/bodystyle/wiki/Presentaci%C3%B3n#Estructura)
+- [Get Started]()
+- [Descarga]()
+- [Instalación]()
+- [SPA]()
+- [Licencia]()
+
+## Estructura
+
+- bodystyle
+ - dist
+  - css
+   - bodystyle.css
+   - bodustyle.map
+   - bodystyle.min.css
+   - grillaSolo.css
+   - grillaSolo.map 
+   - tema-claro.css 
+   - tema-claro.map 
+   - tema-oscuro.css `Proviende de` [show-sintax]() 
+   - tema-oscuro.map
+
+
 
 
 
