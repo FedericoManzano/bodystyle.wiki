@@ -35,9 +35,9 @@ Podemos ver la explicación de todas las funcionalidades de la librería a trav�
 
 ## Estructura
 
-*  - bodystyle
-* *  - dist
-* * *   - css
+* bodystyle
+  * dist
+    *css
 * * * *    - bodystyle.css
 * * * *    - bodustyle.map
 * * * *    - bodystyle.min.css
