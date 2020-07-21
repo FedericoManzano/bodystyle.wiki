@@ -5,7 +5,9 @@
 [![Npm](https://img.shields.io/badge/NPM-6.14.5-blue.svg)](https://www.npmjs.com/package/body-ui)
 [![webpack](https://img.shields.io/badge/webpack-4.43.0-blue.svg)](https://github.com/FedericoManzano/bodystyle/blob/master/webpack.config.js)
 [![css-loader](https://img.shields.io/badge/cssloader-3.6.0-blue.svg)](https://github.com/webpack-contrib/css-loader)
-[![style-loader](https://img.shields.io/badge/cssloader-1.2.1-blue.svg)](https://github.com/webpack-contrib/style-loader)
+[![style-loader](https://img.shields.io/badge/styleloader-1.2.1-blue.svg)](https://github.com/webpack-contrib/style-loader)
+[![show-code](https://img.shields.io/badge/show-code-1.1.1-red.svg)](https://github.com/FedericoManzano/show-code)
+[![dynamics-tips](https://img.shields.io/badge/dynamics-tips-1.8.0-red.svg)](https://github.com/FedericoManzano/dynamics-tips)
 [![package](https://img.shields.io/badge/size-3.98MB-purple.svg)](https://www.npmjs.com/package/body-ui)
 
 
