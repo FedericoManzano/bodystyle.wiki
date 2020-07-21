@@ -4,6 +4,8 @@
 [![Licencia](https://img.shields.io/badge/MIT-3.5.0-blue.svg)](https://github.com/FedericoManzano/bodystyle/blob/master/LICENCE)
 [![Npm](https://img.shields.io/badge/NPM-6.14.5-blue.svg)](https://www.npmjs.com/package/body-ui)
 [![webpack](https://img.shields.io/badge/webpack-4.43.0-blue.svg)](https://github.com/FedericoManzano/bodystyle/blob/master/webpack.config.js)
+[![package](https://img.shields.io/badge/size-3.98MB-purple.svg)](https://www.npmjs.com/package/body-ui)
+
 
 Es una librería para la rápida creación de la interfaz de usuario en los sitios y aplicaciones web. 
 A través de tecnologías como **Webpack**, **Babel** y **Sass** se crearon un conjunto de funcionalidades típicas en el desarrollo de frontend de páginas web.
